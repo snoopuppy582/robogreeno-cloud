@@ -1,0 +1,23 @@
+greenhouse:
+  width: 10
+  height: 8
+  hotspot_count: 3          # number of high-data-rate zones (disease / insect areas)
+
+spiders:
+  count: 6
+  storage_capacity_mb: 32   # configurable SD card size
+  ble_radius_m: 5.0
+
+carriers:
+  count: 2
+  storage_capacity_mb: 512
+  wifi_radius_m: 10.0
+  ble_radius_m: 5.0
+
+dtn:
+  algorithm: epidemic        # epidemic | prophet | spray_and_wait
+  spray_and_wait_copies: 4
+
+simulation:
+  ticks: 500
+  fps: 10                    # visualization frame rate (0 = headless / max speed)
